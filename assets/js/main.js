@@ -87,7 +87,7 @@
         `Hi Dreamlike,\n\n${form.elements.message.value.trim()}\n\n` +
         `What I need: ${type}\nName: ${name}\nEmail: ${form.elements.email.value.trim()}\n`;
       window.location.href =
-        `mailto:contato@studiodreamlike.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        `mailto:gyan.1519@hotmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
   }
 
